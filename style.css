@@ -13,7 +13,7 @@ body{
     font-family: arial, sans-serif;
     background-color: hsl(229, 100%, 79%);
     border-radius: 15px;
-    max-width: 500px;
+    max-width: 400px;
     overflow: hidden;
 }
 #display{
@@ -38,8 +38,8 @@ body{
 
 
 button{
-    width: 100px;
-    height: 100px;
+    width: 75px;
+    height: 75px;
     border-radius: 50px; 
     border: none;
     background-color: hsl(226, 53%, 52%);
